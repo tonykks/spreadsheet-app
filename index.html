@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spreadsheet App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <button id="export-btn" type="button">Export Spreadsheet</button>
+    <p id="cell-display">Cell: -</p>
+
+    <table id="spreadsheet">
+      <colgroup>
+        <col class="col-corner">
+        <col data-col="A">
+        <col data-col="B">
+        <col data-col="C">
+        <col data-col="D">
+        <col data-col="E">
+        <col data-col="F">
+        <col data-col="G">
+        <col data-col="H">
+        <col data-col="I">
+      </colgroup>
+      <thead>
+        <tr>
+          <th class="corner"></th>
+          <th data-col="A">A</th>
+          <th data-col="B">B</th>
+          <th data-col="C">C</th>
+          <th data-col="D">D</th>
+          <th data-col="E">E</th>
+          <th data-col="F">F</th>
+          <th data-col="G">G</th>
+          <th data-col="H">H</th>
+          <th data-col="I">I</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th data-row="1">1</th>
+          <td contenteditable="true" data-row="1" data-col="A"></td>
+          <td contenteditable="true" data-row="1" data-col="B"></td>
+          <td contenteditable="true" data-row="1" data-col="C"></td>
+          <td contenteditable="true" data-row="1" data-col="D"></td>
+          <td contenteditable="true" data-row="1" data-col="E"></td>
+          <td contenteditable="true" data-row="1" data-col="F"></td>
+          <td contenteditable="true" data-row="1" data-col="G"></td>
+          <td contenteditable="true" data-row="1" data-col="H"></td>
+          <td contenteditable="true" data-row="1" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="2">2</th>
+          <td contenteditable="true" data-row="2" data-col="A"></td>
+          <td contenteditable="true" data-row="2" data-col="B"></td>
+          <td contenteditable="true" data-row="2" data-col="C"></td>
+          <td contenteditable="true" data-row="2" data-col="D"></td>
+          <td contenteditable="true" data-row="2" data-col="E"></td>
+          <td contenteditable="true" data-row="2" data-col="F"></td>
+          <td contenteditable="true" data-row="2" data-col="G"></td>
+          <td contenteditable="true" data-row="2" data-col="H"></td>
+          <td contenteditable="true" data-row="2" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="3">3</th>
+          <td contenteditable="true" data-row="3" data-col="A"></td>
+          <td contenteditable="true" data-row="3" data-col="B"></td>
+          <td contenteditable="true" data-row="3" data-col="C"></td>
+          <td contenteditable="true" data-row="3" data-col="D"></td>
+          <td contenteditable="true" data-row="3" data-col="E"></td>
+          <td contenteditable="true" data-row="3" data-col="F"></td>
+          <td contenteditable="true" data-row="3" data-col="G"></td>
+          <td contenteditable="true" data-row="3" data-col="H"></td>
+          <td contenteditable="true" data-row="3" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="4">4</th>
+          <td contenteditable="true" data-row="4" data-col="A"></td>
+          <td contenteditable="true" data-row="4" data-col="B"></td>
+          <td contenteditable="true" data-row="4" data-col="C"></td>
+          <td contenteditable="true" data-row="4" data-col="D"></td>
+          <td contenteditable="true" data-row="4" data-col="E"></td>
+          <td contenteditable="true" data-row="4" data-col="F"></td>
+          <td contenteditable="true" data-row="4" data-col="G"></td>
+          <td contenteditable="true" data-row="4" data-col="H"></td>
+          <td contenteditable="true" data-row="4" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="5">5</th>
+          <td contenteditable="true" data-row="5" data-col="A"></td>
+          <td contenteditable="true" data-row="5" data-col="B"></td>
+          <td contenteditable="true" data-row="5" data-col="C"></td>
+          <td contenteditable="true" data-row="5" data-col="D"></td>
+          <td contenteditable="true" data-row="5" data-col="E"></td>
+          <td contenteditable="true" data-row="5" data-col="F"></td>
+          <td contenteditable="true" data-row="5" data-col="G"></td>
+          <td contenteditable="true" data-row="5" data-col="H"></td>
+          <td contenteditable="true" data-row="5" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="6">6</th>
+          <td contenteditable="true" data-row="6" data-col="A"></td>
+          <td contenteditable="true" data-row="6" data-col="B"></td>
+          <td contenteditable="true" data-row="6" data-col="C"></td>
+          <td contenteditable="true" data-row="6" data-col="D"></td>
+          <td contenteditable="true" data-row="6" data-col="E"></td>
+          <td contenteditable="true" data-row="6" data-col="F"></td>
+          <td contenteditable="true" data-row="6" data-col="G"></td>
+          <td contenteditable="true" data-row="6" data-col="H"></td>
+          <td contenteditable="true" data-row="6" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="7">7</th>
+          <td contenteditable="true" data-row="7" data-col="A"></td>
+          <td contenteditable="true" data-row="7" data-col="B"></td>
+          <td contenteditable="true" data-row="7" data-col="C"></td>
+          <td contenteditable="true" data-row="7" data-col="D"></td>
+          <td contenteditable="true" data-row="7" data-col="E"></td>
+          <td contenteditable="true" data-row="7" data-col="F"></td>
+          <td contenteditable="true" data-row="7" data-col="G"></td>
+          <td contenteditable="true" data-row="7" data-col="H"></td>
+          <td contenteditable="true" data-row="7" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="8">8</th>
+          <td contenteditable="true" data-row="8" data-col="A"></td>
+          <td contenteditable="true" data-row="8" data-col="B"></td>
+          <td contenteditable="true" data-row="8" data-col="C"></td>
+          <td contenteditable="true" data-row="8" data-col="D"></td>
+          <td contenteditable="true" data-row="8" data-col="E"></td>
+          <td contenteditable="true" data-row="8" data-col="F"></td>
+          <td contenteditable="true" data-row="8" data-col="G"></td>
+          <td contenteditable="true" data-row="8" data-col="H"></td>
+          <td contenteditable="true" data-row="8" data-col="I"></td>
+        </tr>
+        <tr>
+          <th data-row="9">9</th>
+          <td contenteditable="true" data-row="9" data-col="A"></td>
+          <td contenteditable="true" data-row="9" data-col="B"></td>
+          <td contenteditable="true" data-row="9" data-col="C"></td>
+          <td contenteditable="true" data-row="9" data-col="D"></td>
+          <td contenteditable="true" data-row="9" data-col="E"></td>
+          <td contenteditable="true" data-row="9" data-col="F"></td>
+          <td contenteditable="true" data-row="9" data-col="G"></td>
+          <td contenteditable="true" data-row="9" data-col="H"></td>
+          <td contenteditable="true" data-row="9" data-col="I"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
